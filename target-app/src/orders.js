@@ -22,15 +22,15 @@ function applyDiscount(subtotal) {
 }
 
 function validateOrder(order) {
-  if (order == null) {
+  if (order === null) {
     throw new Error('order is required');
   }
-  if (order.items == undefined || order.items.length == 0) {
+  if (order.items === undefined || order.items.length === 0) {
     throw new Error('order must have at least one item');
   }
   for (var i = 0; i < order.items.length; i++) {
     var item = order.items[i];
-    if (item.quantity == undefined || item.quantity <= 0) {
+    if (item.quantity === undefined || item.quantity <= 0) {
       throw new Error('item quantity must be positive: ' + item.productId);
     }
   }
