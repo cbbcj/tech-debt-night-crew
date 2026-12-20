@@ -1,0 +1,17 @@
+{
+  "name": "tech-debt-night-crew",
+  "version": "0.1.0",
+  "description": "Night Shift hackathon: Omega agent team that fixes SonarQube issues overnight with Tirion",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "night-shift": "node src/night-shift.mjs",
+    "test": "node --test \"target-app/test/*.test.js\""
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.8.3",
+    "@future-agi/omega-memory": "^1.8.3",
+    "@future-agi/omega-sdk": "^1.8.3"
+  },
+  "engines": { "node": ">=22.18" }
+}

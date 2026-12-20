@@ -1,0 +1,10 @@
+{
+  "name": "target-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tiny inventory/order service for a small shop (tech-debt cleanup target).",
+  "scripts": {
+    "test": "node --test test/"
+  }
+}
