@@ -1,0 +1,4 @@
+[
+  {"key":"local-eq-inventory","rule":"javascript:S1440","severity":"MAJOR","type":"CODE_SMELL","message":"Use '===' instead of '==' in inventory.js product lookup and null checks","component":"cbbcj_tech-debt-night-crew:target-app/src/inventory.js","line":14,"effort":"5min"},
+  {"key":"local-eq-orders","rule":"javascript:S1440","severity":"MAJOR","type":"CODE_SMELL","message":"Use '===' instead of '==' in orders.js validation checks","component":"cbbcj_tech-debt-night-crew:target-app/src/orders.js","line":null,"effort":"5min"}
+]

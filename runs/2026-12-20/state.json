@@ -1,0 +1,15 @@
+{
+  "done": {
+    "local-eq-inventory": {
+      "status": "fixed",
+      "note": "committed",
+      "at": "2026-12-20T14:59:55.974Z"
+    },
+    "local-eq-orders": {
+      "status": "fixed",
+      "note": "committed",
+      "at": "2026-12-20T15:02:16.273Z"
+    }
+  },
+  "startedAt": "2026-12-20T14:58:51.140Z"
+}

@@ -57,6 +57,10 @@ async function sonarGet(path) {
 
 // ---------------------------------------------------------------- Scout ----
 export async function fetchIssues() {
+  // Local queue override for dry runs before the first SonarQube scan lands.
+  if (process.env.NIGHT_CREW_LOCAL_QUEUE && existsSync(process.env.NIGHT_CREW_LOCAL_QUEUE)) {
+    return JSON.parse(readFileSync(process.env.NIGHT_CREW_LOCAL_QUEUE, "utf8"));
+  }
   const data = await sonarGet(
     `/api/issues/search?componentKeys=${encodeURIComponent(config.sonarProjectKey)}&resolved=false&ps=100`
   );
