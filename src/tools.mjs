@@ -122,7 +122,7 @@ export function runTirionFix(issue, runDirectory) {
 
 // ------------------------------------------------------------ Verifier ----
 export async function runTests() {
-  const r = await exec("node", ["--test", "target-app/test/app.test.js"]);
+  const r = await exec("node", ["--test", "target-app/test/app.test.js", "target-app/test/legacy.test.js"]);
   return { ok: r.ok, tail: (r.stdout + r.stderr).split("\n").slice(-15).join("\n") };
 }
 
