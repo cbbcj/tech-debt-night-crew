@@ -11,7 +11,7 @@ const LOW_STOCK_THRESHOLD = 5;
 
 function findProduct(products, productId) {
   for (var i = 0; i < products.length; i++) {
-    if (products[i].id == productId) {
+    if (products[i].id === productId) {
       return products[i];
     }
   }
