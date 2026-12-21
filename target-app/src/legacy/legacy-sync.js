@@ -30,13 +30,9 @@ function needsFullSync(products) {
   return products.length == 0;
 }
 
-// Sync mode selection; both branches return the same mode.
+// Sync mode always selects the full mode.
 function syncMode(flag) {
-  if (flag == true) {
-    return 'full';
-  } else {
-    return 'full';
-  }
+  return 'full';
 }
 
 function tierOf(value) {
