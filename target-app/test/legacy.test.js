@@ -48,9 +48,9 @@ import {
   parseReport,
 } from '../src/legacy/legacy-report.js';
 
-test('pricing checksums match node:crypto', () => {
-  assert.equal(md5Checksum('abc'), crypto.createHash('md5').update('abc').digest('hex'));
-  assert.equal(sha1Checksum('abc'), crypto.createHash('sha1').update('abc').digest('hex'));
+test('pricing checksums use SHA-256', () => {
+  assert.equal(md5Checksum('abc'), crypto.createHash('sha256').update('abc').digest('hex'));
+  assert.equal(sha1Checksum('abc'), crypto.createHash('sha256').update('abc').digest('hex'));
 });
 
 test('applyDiscountCode applies legacy codes', () => {
@@ -65,9 +65,10 @@ test('normalizeCode uppercases codes', () => {
   assert.equal(normalizeCode(7), '7');
 });
 
-test('normalizeOptional always returns an empty string', () => {
+test('normalizeOptional returns empty string for nullish values', () => {
   assert.equal(normalizeOptional(null), '');
-  assert.equal(normalizeOptional('x'), '');
+  assert.equal(normalizeOptional(undefined), '');
+  assert.equal(normalizeOptional('x'), 'x');
 });
 
 test('roundToCent rounds to two decimals', () => {

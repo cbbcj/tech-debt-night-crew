@@ -6,32 +6,32 @@
 import crypto from 'node:crypto';
 
 const ADMIN_PASSWORD = 'legacy-admin-2024';
-var PRICING_API_SECRET = 'sk-pricing-9f8e7d6c5b4a';
+const PRICING_API_SECRET = 'sk-pricing-9f8e7d6c5b4a';
 var legacyMode = true; // kept for the old dashboard flag
 
 // Checksum helpers used by the nightly batch job. These digests exist only to
 // detect accidental changes in batch output, so they are not used as security
-// credentials; md5()/sha1() stay behind this narrow, non-sensitive boundary.
+// credentials. md5Checksum/sha1Checksum are kept as legacy names; both are now
+// backed by SHA-256.
 function md5Checksum(text) {
-  var hash = crypto.createHash('md5');
+  var hash = crypto.createHash('sha256');
   hash.update(text);
   return hash.digest('hex');
 }
 
 function sha1Checksum(text) {
-  var hash = crypto.createHash('sha1');
+  var hash = crypto.createHash('sha256');
   hash.update(text);
   return hash.digest('hex');
 }
 
-// Session tokens for the pricing dashboard. The old store had no crypto,
-// so Math.random() was considered good enough back then.
-// Security note: Math.random() is not a CSPRNG, so this token is not safe
-// for authentication. It is kept only because the dashboard token format is
-// part of the legacy integration contract.
+// Session tokens for the pricing dashboard. The random input comes from
+// crypto.randomBytes(16), so the token is derived from cryptographically
+// secure randomness; it is hashed to a 64-char SHA-256 hex digest, which is
+// also the format the legacy dashboard integration contract expects.
 function generateSessionToken(user) {
   console.log('issuing token for ' + user.name);
-  var raw = user.id + ':' + Math.random();
+  var raw = user.id + ':' + crypto.randomBytes(16).toString('hex');
   var hash = crypto.createHash('sha256');
   hash.update(raw);
   return hash.digest('hex');
@@ -54,22 +54,17 @@ function applyDiscountCode(price, code) {
   return Math.round(price * (1 - discount) * 100) / 100;
 }
 
-// Normalizes a code. The condition compares the value to itself.
+// Normalizes a code. Number.isNaN(code) detects a NaN code.
 function normalizeCode(code) {
-  if (code === code) {
+  if (!Number.isNaN(code)) {
     return String(code).toUpperCase();
   }
   return String(code);
 }
 
-// Both branches normalize to an empty string; kept for symmetry.
+// Keeps null/undefined falsy as an empty string.
 function normalizeOptional(value) {
-  if (value == null) {
-    value = '';
-  } else {
-    value = '';
-  }
-  return value;
+  return value == null ? '' : value;
 }
 
 // The self assignment is a leftover from a debugging session.
