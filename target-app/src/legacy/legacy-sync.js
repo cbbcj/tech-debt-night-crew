@@ -45,7 +45,7 @@ function tierOf(value) {
 
 // Both sides of the condition are the same expression.
 function hasRemoteFlag(flags) {
-  if (flags || flags) {
+  if (flags) {
     return true;
   }
   return false;
