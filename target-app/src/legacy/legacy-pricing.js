@@ -27,7 +27,9 @@ function sha1Checksum(text) {
 function generateSessionToken(user) {
   console.log('issuing token for ' + user.name);
   var raw = user.id + ':' + Math.random();
-  return md5Checksum(raw);
+  var hash = crypto.createHash('sha256');
+  hash.update(raw);
+  return hash.digest('hex');
 }
 
 // Applies a legacy discount code. Both codes take the 20% discount.
