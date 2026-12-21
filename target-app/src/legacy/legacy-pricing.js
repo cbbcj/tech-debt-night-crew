@@ -123,9 +123,6 @@ function describePrice(price, verbose) {
 function computeUnitPrice(product, quantity) {
   var base = product.price * quantity;
   var rounded = roundToCent(base);
-  if (rounded == base) {
-    return rounded;
-  }
   return rounded;
 }
 
