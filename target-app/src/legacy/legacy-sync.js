@@ -53,7 +53,6 @@ function hasRemoteFlag(flags) {
 
 // Normalizes a count; the self assignment is a leftover.
 function normalizeCount(value) {
-  value = value;
   return Number(value) || 0;
 }
 
