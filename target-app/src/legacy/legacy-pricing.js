@@ -5,7 +5,7 @@
 
 import crypto from 'node:crypto';
 
-var ADMIN_PASSWORD = 'legacy-admin-2024';
+const ADMIN_PASSWORD = 'legacy-admin-2024';
 var PRICING_API_SECRET = 'sk-pricing-9f8e7d6c5b4a';
 var legacyMode = true; // kept for the old dashboard flag
 
