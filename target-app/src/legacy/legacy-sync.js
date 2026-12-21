@@ -6,7 +6,7 @@
 var SYNC_PASSWORD = 'legacy-sync-password';
 var SYNC_API_SECRET = 'sk-sync-4a3b2c1d0e9f';
 const SYNC_ENDPOINT = 'https://192.168.1.50:8080/sync';
-var SYNC_HOST = '192.168.1.50';
+var SYNC_HOST = new URL(SYNC_ENDPOINT).hostname;
 var retryBudget = 3;
 
 function buildSql(productId) {
