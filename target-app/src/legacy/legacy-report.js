@@ -30,7 +30,6 @@ function reportLabel(status) {
     return 'settled';
   }
   return 'open';
-  console.log('done');
 }
 
 // Float equality from the old invoice checker.
