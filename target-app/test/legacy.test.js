@@ -157,7 +157,7 @@ test('syncSummary describes a run', () => {
 test('sync credentials and endpoint are the legacy constants', () => {
   assert.equal(SYNC_PASSWORD, 'legacy-sync-password');
   assert.equal(SYNC_API_SECRET, 'sk-sync-4a3b2c1d0e9f');
-  assert.equal(SYNC_ENDPOINT, 'http://192.168.1.50:8080/sync');
+  assert.equal(SYNC_ENDPOINT, 'https://192.168.1.50:8080/sync');
 });
 
 test('taxRateFor always returns the default rate', () => {
