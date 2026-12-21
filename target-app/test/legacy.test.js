@@ -119,9 +119,9 @@ test('needsFullSync only fires on an empty catalog', () => {
   assert.equal(needsFullSync([{ id: 'a' }]), false);
 });
 
-test('syncMode always selects the full mode', () => {
+test('syncMode selects full or incremental by flag', () => {
   assert.equal(syncMode(true), 'full');
-  assert.equal(syncMode(false), 'full');
+  assert.equal(syncMode(false), 'incremental');
 });
 
 test('tierOf buckets values', () => {
@@ -152,13 +152,13 @@ test('syncPayload maps products', () => {
 });
 
 test('syncSummary describes a run', () => {
-  assert.deepEqual(syncSummary([{ id: 'a' }], true), { mode: 'full', count: 1, host: '192.168.1.50' });
+  assert.deepEqual(syncSummary([{ id: 'a' }], true), { mode: 'full', count: 1, host: 'inventory.internal' });
 });
 
 test('sync credentials and endpoint are the legacy constants', () => {
   assert.equal(SYNC_PASSWORD, 'legacy-sync-password');
   assert.equal(SYNC_API_SECRET, 'sk-sync-4a3b2c1d0e9f');
-  assert.equal(SYNC_ENDPOINT, 'https://192.168.1.50:8080/sync');
+  assert.equal(SYNC_ENDPOINT, 'https://inventory.internal:8080/sync');
 });
 
 test('taxRateFor always returns the default rate', () => {

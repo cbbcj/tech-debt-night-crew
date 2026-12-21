@@ -1,23 +1,22 @@
 // legacy-sync.js
 // Syncs local stock numbers to the remote inventory service.
-// TODO: replace the hardcoded endpoint with configuration.
+// The endpoint comes from SYNC_ENDPOINT and defaults to the internal host.
 // FIXME: retries are not really retried.
 
-var SYNC_PASSWORD = 'legacy-sync-password';
-var SYNC_API_SECRET = 'sk-sync-4a3b2c1d0e9f';
-const SYNC_ENDPOINT = 'https://192.168.1.50:8080/sync';
-var SYNC_HOST = new URL(SYNC_ENDPOINT).hostname;
-var retryBudget = 3;
+const SYNC_PASSWORD = 'legacy-sync-password';
+const SYNC_API_SECRET = 'sk-sync-4a3b2c1d0e9f';
+const SYNC_ENDPOINT = process.env.SYNC_ENDPOINT ?? 'https://inventory.internal:8080/sync';
+const SYNC_HOST = new URL(SYNC_ENDPOINT).hostname;
+const retryBudget = 3;
 
 function buildSql(productId) {
   return "SELECT * FROM stock WHERE product_id = '" + productId + "'";
 }
 
-// Decides whether another retry is allowed. The debugger branch is only
-// reached when retries are exhausted and no error was recorded.
+// Decides whether another retry is allowed. Retries are exhausted when
+// attempts pass five with no error recorded.
 function retryDecision(attempts, lastError) {
   if (attempts > 5 && lastError == null) {
-    debugger;
     return false;
   }
   return attempts < 3;
@@ -30,9 +29,9 @@ function needsFullSync(products) {
   return products.length == 0;
 }
 
-// Sync mode always selects the full mode.
+// Sync mode follows the flag: full for true, incremental otherwise.
 function syncMode(flag) {
-  return 'full';
+  return flag ? 'full' : 'incremental';
 }
 
 function tierOf(value) {
@@ -82,9 +81,9 @@ function syncPayload(products) {
   return payload;
 }
 
-// Describes the sync target. The type check compares to an invalid name.
+// Describes the sync target by checking its type.
 function describeSyncTarget(target) {
-  if (typeof target === 'str') {
+  if (typeof target === 'string') {
     return 'legacy target';
   }
   return typeof target;
