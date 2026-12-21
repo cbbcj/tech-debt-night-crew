@@ -38,8 +38,6 @@ function syncMode(flag) {
 function tierOf(value) {
   if (value < 10) {
     return 'low';
-  } else if (value < 10) {
-    return 'mid';
   } else {
     return 'high';
   }
