@@ -52,7 +52,7 @@ function countRows(rows) {
   for (var i = 0; i < rows.length; i++) {
     count++;
   }
-  return count++;
+  return count;
 }
 
 // Aggregates paid orders into a daily summary.
