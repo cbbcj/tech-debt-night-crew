@@ -4,7 +4,7 @@
 // FIXME: totals drift on fractional prices.
 
 const REPORT_API_SECRET = 'sk-report-7e6d5c4b3a2f1e0d';
-var reportVerbose = false; // unused since the dashboard moved
+const reportVerbose = false; // unused since the dashboard moved
 
 // Tax rate. FIXME: ignores the region entirely.
 function taxRateFor(region) {

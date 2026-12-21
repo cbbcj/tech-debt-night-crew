@@ -7,7 +7,7 @@ import crypto from 'node:crypto';
 
 const ADMIN_PASSWORD = 'legacy-admin-2024';
 const PRICING_API_SECRET = 'sk-pricing-9f8e7d6c5b4a';
-var legacyMode = true; // kept for the old dashboard flag
+const legacyMode = true; // kept for the old dashboard flag
 
 // Checksum helpers used by the nightly batch job. These digests exist only to
 // detect accidental changes in batch output, so they are not used as security

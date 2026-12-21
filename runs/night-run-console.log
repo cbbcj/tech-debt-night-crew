@@ -1,0 +1,229 @@
+[night-run] proxy.ok model proxy answering on 127.0.0.1:18787
+[night-run] preflight.ok test suite green
+[night-run] shift.clock-in pause=600000ms max=30
+{"ts":"2026-12-21T12:05:29.443Z","event":"shift.start","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T12:05:29.493Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":0,"next":["scout_fetch"]}
+(node:4170) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T12:05:29.708Z","event":"scout.queue","count":30}
+{"ts":"2026-12-21T12:05:29.715Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":1,"next":["scout_plan"]}
+{"ts":"2026-12-21T12:05:33.691Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":2,"next":["fix_0"]}
+{"ts":"2026-12-21T12:05:33.700Z","event":"fixer.start","issue":"AaKUEXQWIVlIqOnXf6-K","rule":"javascript:S128"}
+{"ts":"2026-12-21T12:06:16.704Z","event":"fixer.done","issue":"AaKUEXQWIVlIqOnXf6-K","status":"fixed","note":"committed"}
+{"ts":"2026-12-21T12:16:16.788Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":3,"next":["fix_1"]}
+{"ts":"2026-12-21T12:16:16.797Z","event":"fixer.start","issue":"AaKUEXQWIVlIqOnXf6-O","rule":"javascript:S3516"}
+{"ts":"2026-12-21T12:17:34.146Z","event":"fixer.done","issue":"AaKUEXQWIVlIqOnXf6-O","status":"fixed","note":"committed"}
+{"ts":"2026-12-21T12:32:46.912Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T12:32:46.927Z","event":"workflow.resume","superstep":3,"next":["fix_1"]}
+{"ts":"2026-12-21T12:32:46.951Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":4,"next":["fix_2"]}
+{"ts":"2026-12-21T12:32:46.953Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-d","rule":"javascript:S3516"}
+(node:1862) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T12:32:48.917Z","event":"fixer.done","issue":"AaKUEXR9IVlIqOnXf6-d","status":"needs-human","note":"tirion session failed, rolled back"}
+{"ts":"2026-12-21T12:42:44.466Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T12:42:44.482Z","event":"workflow.resume","superstep":4,"next":["fix_2"]}
+{"ts":"2026-12-21T12:42:44.508Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":5,"next":["fix_3"]}
+{"ts":"2026-12-21T12:42:44.510Z","event":"fixer.start","issue":"AaKUEXQWIVlIqOnXf6-F","rule":"javascript:S6861"}
+(node:2737) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T12:43:23.599Z","event":"fixer.done","issue":"AaKUEXQWIVlIqOnXf6-F","status":"fixed","note":"committed"}
+{"ts":"2026-12-21T12:52:58.776Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T12:52:58.791Z","event":"workflow.resume","superstep":5,"next":["fix_3"]}
+{"ts":"2026-12-21T12:52:58.814Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":6,"next":["fix_4"]}
+{"ts":"2026-12-21T12:52:58.816Z","event":"fixer.start","issue":"AaKUEXQWIVlIqOnXf6-G","rule":"javascript:S6861"}
+(node:1825) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T12:53:00.316Z","event":"fixer.done","issue":"AaKUEXQWIVlIqOnXf6-G","status":"needs-human","note":"tirion session failed, rolled back"}
+{"ts":"2026-12-21T13:04:11.867Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T13:04:11.884Z","event":"workflow.resume","superstep":6,"next":["fix_4"]}
+{"ts":"2026-12-21T13:04:11.909Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":7,"next":["fix_5"]}
+{"ts":"2026-12-21T13:04:11.911Z","event":"fixer.start","issue":"AaKUEXQWIVlIqOnXf6-H","rule":"javascript:S4790"}
+(node:1967) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T13:07:37.461Z","event":"fixer.done","issue":"AaKUEXQWIVlIqOnXf6-H","status":"fixed","note":"committed"}
+{"ts":"2026-12-21T13:08:55.158Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T13:08:55.177Z","event":"workflow.resume","superstep":7,"next":["fix_5"]}
+{"ts":"2026-12-21T13:08:55.202Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":8,"next":["fix_6"]}
+{"ts":"2026-12-21T13:08:55.205Z","event":"fixer.start","issue":"AaKUEXQWIVlIqOnXf6-I","rule":"javascript:S4790"}
+(node:3468) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T13:10:05.507Z","event":"fixer.done","issue":"AaKUEXQWIVlIqOnXf6-I","status":"fixed","note":"committed"}
+{"ts":"2026-12-21T13:20:05.665Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":9,"next":["fix_7"]}
+{"ts":"2026-12-21T13:20:05.693Z","event":"fixer.start","issue":"AaKUEXR5IVlIqOnXf6-P","rule":"javascript:S6861"}
+{"ts":"2026-12-21T13:20:34.076Z","event":"fixer.done","issue":"AaKUEXR5IVlIqOnXf6-P","status":"fixed","note":"committed"}
+{"ts":"2026-12-21T13:33:36.707Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T13:33:36.719Z","event":"workflow.resume","superstep":9,"next":["fix_7"]}
+{"ts":"2026-12-21T13:33:36.743Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":10,"next":["fix_8"]}
+{"ts":"2026-12-21T13:33:36.746Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-X","rule":"javascript:S6861"}
+(node:1862) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T13:33:38.905Z","event":"fixer.done","issue":"AaKUEXR9IVlIqOnXf6-X","status":"needs-human","note":"tirion session failed, rolled back"}
+{"ts":"2026-12-21T13:43:39.030Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":11,"next":["fix_9"]}
+{"ts":"2026-12-21T13:43:39.056Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-Y","rule":"javascript:S6861"}
+{"ts":"2026-12-21T13:53:24.623Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T13:53:24.642Z","event":"workflow.resume","superstep":11,"next":["fix_9"]}
+{"ts":"2026-12-21T13:53:24.666Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-Y","rule":"javascript:S6861"}
+(node:1854) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T13:53:26.153Z","event":"fixer.done","issue":"AaKUEXR9IVlIqOnXf6-Y","status":"needs-human","note":"tirion session failed, rolled back"}
+{"ts":"2026-12-21T14:03:58.799Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T14:03:58.826Z","event":"workflow.resume","superstep":11,"next":["fix_9"]}
+{"ts":"2026-12-21T14:03:58.851Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":12,"next":["fix_10"]}
+{"ts":"2026-12-21T14:03:58.853Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-Z","rule":"javascript:S6861"}
+(node:2812) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T14:04:48.001Z","event":"fixer.done","issue":"AaKUEXR9IVlIqOnXf6-Z","status":"fixed","note":"committed"}
+{"ts":"2026-12-21T14:13:40.559Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T14:13:40.575Z","event":"workflow.resume","superstep":12,"next":["fix_10"]}
+{"ts":"2026-12-21T14:13:40.596Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":13,"next":["fix_11"]}
+{"ts":"2026-12-21T14:13:40.599Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-b","rule":"javascript:S6861"}
+(node:1881) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T14:13:42.015Z","event":"fixer.done","issue":"AaKUEXR9IVlIqOnXf6-b","status":"needs-human","note":"tirion session failed, rolled back"}
+{"ts":"2026-12-21T14:22:58.045Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T14:22:58.067Z","event":"workflow.resume","superstep":13,"next":["fix_11"]}
+{"ts":"2026-12-21T14:22:58.100Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":14,"next":["fix_12"]}
+{"ts":"2026-12-21T14:22:58.102Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-i","rule":"javascript:S4125"}
+(node:2740) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T14:22:58.862Z","event":"fixer.done","issue":"AaKUEXR9IVlIqOnXf6-i","status":"needs-human","note":"tirion session failed, rolled back"}
+[night-run] proxy.ok model proxy answering on 127.0.0.1:18787
+[night-run] preflight.ok test suite green
+[night-run] shift.clock-in pause=600000ms max=30
+{"ts":"2026-12-21T14:43:15.242Z","event":"shift.start","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T14:43:15.286Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":0,"next":["scout_fetch"]}
+(node:1873) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T14:43:15.511Z","event":"scout.queue","count":30}
+{"ts":"2026-12-21T14:43:15.515Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":1,"next":["scout_plan"]}
+{"ts":"2026-12-21T14:43:25.663Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":2,"next":["fix_0"]}
+{"ts":"2026-12-21T14:43:25.674Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":3,"next":["fix_1"]}
+{"ts":"2026-12-21T14:43:25.677Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":4,"next":["fix_2"]}
+{"ts":"2026-12-21T14:43:25.679Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":5,"next":["fix_3"]}
+{"ts":"2026-12-21T14:43:25.682Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":6,"next":["fix_4"]}
+{"ts":"2026-12-21T14:43:25.686Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":7,"next":["fix_5"]}
+{"ts":"2026-12-21T14:43:25.690Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":8,"next":["fix_6"]}
+{"ts":"2026-12-21T14:43:25.693Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":9,"next":["fix_7"]}
+{"ts":"2026-12-21T14:43:25.697Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":10,"next":["fix_8"]}
+{"ts":"2026-12-21T14:43:25.700Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":11,"next":["fix_9"]}
+{"ts":"2026-12-21T14:43:25.703Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":12,"next":["fix_10"]}
+{"ts":"2026-12-21T14:43:25.706Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":13,"next":["fix_11"]}
+{"ts":"2026-12-21T14:43:25.709Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":14,"next":["fix_12"]}
+{"ts":"2026-12-21T14:43:25.727Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":15,"next":["fix_13"]}
+{"ts":"2026-12-21T14:43:25.735Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":16,"next":["fix_14"]}
+{"ts":"2026-12-21T14:43:25.765Z","event":"fixer.start","issue":"AaKUEXQWIVlIqOnXf6-L","rule":"javascript:S6679"}
+{"ts":"2026-12-21T14:43:28.237Z","event":"fixer.done","issue":"AaKUEXQWIVlIqOnXf6-L","status":"needs-human","note":"tirion session failed, rolled back"}
+{"ts":"2026-12-21T14:54:23.500Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T14:54:23.520Z","event":"workflow.resume","superstep":16,"next":["fix_14"]}
+{"ts":"2026-12-21T14:54:23.551Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":17,"next":["fix_15"]}
+{"ts":"2026-12-21T14:54:23.554Z","event":"fixer.start","issue":"AaKUEXQWIVlIqOnXf6-M","rule":"javascript:S3923"}
+(node:2932) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T15:03:04.438Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T15:03:04.451Z","event":"workflow.resume","superstep":17,"next":["fix_15"]}
+{"ts":"2026-12-21T15:03:04.474Z","event":"fixer.start","issue":"AaKUEXQWIVlIqOnXf6-M","rule":"javascript:S3923"}
+(node:1845) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T15:03:05.836Z","event":"fixer.done","issue":"AaKUEXQWIVlIqOnXf6-M","status":"needs-human","note":"tirion session failed, rolled back"}
+{"ts":"2026-12-21T15:12:33.353Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T15:12:33.372Z","event":"workflow.resume","superstep":17,"next":["fix_15"]}
+{"ts":"2026-12-21T15:12:33.399Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":18,"next":["fix_16"]}
+{"ts":"2026-12-21T15:12:33.402Z","event":"fixer.start","issue":"AaKUEXQWIVlIqOnXf6-N","rule":"javascript:S1656"}
+(node:2692) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T15:22:44.235Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T15:22:44.253Z","event":"workflow.resume","superstep":18,"next":["fix_16"]}
+{"ts":"2026-12-21T15:22:44.275Z","event":"fixer.start","issue":"AaKUEXQWIVlIqOnXf6-N","rule":"javascript:S1656"}
+(node:1812) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T15:32:28.819Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T15:32:28.852Z","event":"workflow.resume","superstep":18,"next":["fix_16"]}
+{"ts":"2026-12-21T15:32:28.876Z","event":"fixer.start","issue":"AaKUEXQWIVlIqOnXf6-N","rule":"javascript:S1656"}
+(node:2915) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T17:03:32.364Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T17:03:32.385Z","event":"workflow.resume","superstep":24,"next":["fix_22"]}
+{"ts":"2026-12-21T17:03:32.420Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":25,"next":["fix_23"]}
+{"ts":"2026-12-21T17:03:32.422Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-f","rule":"javascript:S1862"}
+(node:1998) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T17:12:44.854Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T17:12:44.873Z","event":"workflow.resume","superstep":25,"next":["fix_23"]}
+{"ts":"2026-12-21T17:12:44.893Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-f","rule":"javascript:S1862"}
+(node:3697) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T17:22:32.637Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T17:22:32.664Z","event":"workflow.resume","superstep":25,"next":["fix_23"]}
+{"ts":"2026-12-21T17:22:32.688Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-f","rule":"javascript:S1862"}
+(node:5351) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T17:32:33.759Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T17:32:33.777Z","event":"workflow.resume","superstep":25,"next":["fix_23"]}
+{"ts":"2026-12-21T17:32:33.797Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-f","rule":"javascript:S1862"}
+(node:6561) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T17:42:38.548Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T17:42:38.577Z","event":"workflow.resume","superstep":25,"next":["fix_23"]}
+{"ts":"2026-12-21T17:42:38.597Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-f","rule":"javascript:S1862"}
+(node:7797) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T17:52:31.824Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T17:52:31.845Z","event":"workflow.resume","superstep":25,"next":["fix_23"]}
+{"ts":"2026-12-21T17:52:31.867Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-f","rule":"javascript:S1862"}
+(node:9029) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T18:03:00.342Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T18:03:00.383Z","event":"workflow.resume","superstep":25,"next":["fix_23"]}
+{"ts":"2026-12-21T18:03:00.406Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-f","rule":"javascript:S1862"}
+(node:10285) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T18:12:53.650Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T18:12:53.686Z","event":"workflow.resume","superstep":25,"next":["fix_23"]}
+{"ts":"2026-12-21T18:12:53.708Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-f","rule":"javascript:S1862"}
+(node:11492) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T18:23:28.543Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T18:23:28.563Z","event":"workflow.resume","superstep":25,"next":["fix_23"]}
+{"ts":"2026-12-21T18:23:28.583Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-f","rule":"javascript:S1862"}
+(node:12788) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T18:24:11.333Z","event":"fixer.done","issue":"AaKUEXR9IVlIqOnXf6-f","status":"fixed","note":"committed"}
+{"ts":"2026-12-21T18:34:11.435Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":26,"next":["fix_24"]}
+{"ts":"2026-12-21T18:34:11.447Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-g","rule":"javascript:S1764"}
+{"ts":"2026-12-21T18:34:38.124Z","event":"fixer.done","issue":"AaKUEXR9IVlIqOnXf6-g","status":"fixed","note":"committed"}
+{"ts":"2026-12-21T18:44:38.192Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":27,"next":["fix_25"]}
+{"ts":"2026-12-21T18:44:38.199Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-h","rule":"javascript:S1656"}
+{"ts":"2026-12-21T18:45:05.953Z","event":"fixer.done","issue":"AaKUEXR9IVlIqOnXf6-h","status":"fixed","note":"committed"}
+{"ts":"2026-12-21T18:55:06.039Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":28,"next":["fix_26"]}
+{"ts":"2026-12-21T18:55:06.052Z","event":"fixer.start","issue":"AaKUEXR5IVlIqOnXf6-R","rule":"javascript:S7773"}
+{"ts":"2026-12-21T18:56:30.128Z","event":"fixer.done","issue":"AaKUEXR5IVlIqOnXf6-R","status":"no-change","note":"no changes"}
+{"ts":"2026-12-21T19:06:30.213Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":29,"next":["fix_27"]}
+{"ts":"2026-12-21T19:06:30.219Z","event":"fixer.start","issue":"AaKUEXR5IVlIqOnXf6-T","rule":"javascript:S7773"}
+{"ts":"2026-12-21T19:07:26.487Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T19:07:26.503Z","event":"workflow.resume","superstep":29,"next":["fix_27"]}
+{"ts":"2026-12-21T19:07:26.525Z","event":"fixer.start","issue":"AaKUEXR5IVlIqOnXf6-T","rule":"javascript:S7773"}
+(node:1747) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T19:10:33.982Z","event":"fixer.done","issue":"AaKUEXR5IVlIqOnXf6-T","status":"no-change","note":"no changes"}
+{"ts":"2026-12-21T19:20:34.074Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":30,"next":["fix_28"]}
+{"ts":"2026-12-21T19:20:34.106Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-a","rule":"javascript:S5332"}
+{"ts":"2026-12-21T19:21:08.015Z","event":"fixer.done","issue":"AaKUEXR9IVlIqOnXf6-a","status":"fixed","note":"committed"}
+{"ts":"2026-12-21T19:22:45.049Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T19:22:45.066Z","event":"workflow.resume","superstep":30,"next":["fix_28"]}
+{"ts":"2026-12-21T19:22:45.090Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":31,"next":["fix_29"]}
+{"ts":"2026-12-21T19:22:45.092Z","event":"fixer.start","issue":"AaKUEXR9IVlIqOnXf6-c","rule":"javascript:S1313"}
+(node:4864) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T19:24:01.009Z","event":"fixer.done","issue":"AaKUEXR9IVlIqOnXf6-c","status":"fixed","note":"committed"}
+{"ts":"2026-12-21T19:33:00.874Z","event":"shift.resume","queue":30,"maxIssues":30}
+{"ts":"2026-12-21T19:33:00.901Z","event":"workflow.resume","superstep":31,"next":["fix_29"]}
+{"ts":"2026-12-21T19:33:00.927Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":32,"next":["verifier_verdict"]}
+(node:6732) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"ts":"2026-12-21T19:33:05.922Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":33,"next":["reporter"]}
+{"ts":"2026-12-21T19:33:05.925Z","event":"reporter.done","file":"/home/hatch/workspace/night-shift/repo/runs/2026-12-21/MORNING-REPORT.md"}
+{"ts":"2026-12-21T19:33:05.927Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":34,"next":["final"]}
+{"ts":"2026-12-21T19:33:05.931Z","event":"workflow.checkpoint","phase":"after_superstep","superstep":35,"next":[]}
+{"ts":"2026-12-21T19:33:05.933Z","event":"workflow.checkpoint","phase":"finished","superstep":35,"next":[]}
+{"ts":"2026-12-21T19:33:05.934Z","event":"shift.done","status":"succeeded"}
+Night shift succeeded. Morning report in /home/hatch/workspace/night-shift/repo/runs/2026-12-21

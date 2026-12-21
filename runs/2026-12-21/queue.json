@@ -1,0 +1,302 @@
+[
+  {
+    "key": "AaKUEXQWIVlIqOnXf6-K",
+    "rule": "javascript:S128",
+    "severity": "BLOCKER",
+    "type": "CODE_SMELL",
+    "message": "End this switch case with an unconditional break, continue, return or throw statement.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-pricing.js",
+    "line": 37,
+    "effort": "10min"
+  },
+  {
+    "key": "AaKUEXQWIVlIqOnXf6-O",
+    "rule": "javascript:S3516",
+    "severity": "BLOCKER",
+    "type": "CODE_SMELL",
+    "message": "Refactor this function to not always return the same value.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-pricing.js",
+    "line": 124,
+    "effort": "4min"
+  },
+  {
+    "key": "AaKUEXR9IVlIqOnXf6-d",
+    "rule": "javascript:S3516",
+    "severity": "BLOCKER",
+    "type": "CODE_SMELL",
+    "message": "Refactor this function to not always return the same value.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-sync.js",
+    "line": 34,
+    "effort": "4min"
+  },
+  {
+    "key": "AaKUEXQWIVlIqOnXf6-F",
+    "rule": "javascript:S6861",
+    "severity": "CRITICAL",
+    "type": "CODE_SMELL",
+    "message": "Exporting mutable 'var' binding, use 'const' instead.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-pricing.js",
+    "line": 8,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXQWIVlIqOnXf6-G",
+    "rule": "javascript:S6861",
+    "severity": "CRITICAL",
+    "type": "CODE_SMELL",
+    "message": "Exporting mutable 'var' binding, use 'const' instead.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-pricing.js",
+    "line": 9,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXQWIVlIqOnXf6-H",
+    "rule": "javascript:S4790",
+    "severity": "CRITICAL",
+    "type": "VULNERABILITY",
+    "message": "Make sure this weak hash algorithm is not used in a sensitive context here.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-pricing.js",
+    "line": 14,
+    "effort": "30min"
+  },
+  {
+    "key": "AaKUEXQWIVlIqOnXf6-I",
+    "rule": "javascript:S4790",
+    "severity": "CRITICAL",
+    "type": "VULNERABILITY",
+    "message": "Make sure this weak hash algorithm is not used in a sensitive context here.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-pricing.js",
+    "line": 20,
+    "effort": "30min"
+  },
+  {
+    "key": "AaKUEXR5IVlIqOnXf6-P",
+    "rule": "javascript:S6861",
+    "severity": "CRITICAL",
+    "type": "CODE_SMELL",
+    "message": "Exporting mutable 'var' binding, use 'const' instead.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-report.js",
+    "line": 6,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXR9IVlIqOnXf6-X",
+    "rule": "javascript:S6861",
+    "severity": "CRITICAL",
+    "type": "CODE_SMELL",
+    "message": "Exporting mutable 'var' binding, use 'const' instead.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-sync.js",
+    "line": 6,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXR9IVlIqOnXf6-Y",
+    "rule": "javascript:S6861",
+    "severity": "CRITICAL",
+    "type": "CODE_SMELL",
+    "message": "Exporting mutable 'var' binding, use 'const' instead.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-sync.js",
+    "line": 7,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXR9IVlIqOnXf6-Z",
+    "rule": "javascript:S6861",
+    "severity": "CRITICAL",
+    "type": "CODE_SMELL",
+    "message": "Exporting mutable 'var' binding, use 'const' instead.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-sync.js",
+    "line": 8,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXR9IVlIqOnXf6-b",
+    "rule": "javascript:S6861",
+    "severity": "CRITICAL",
+    "type": "CODE_SMELL",
+    "message": "Exporting mutable 'var' binding, use 'const' instead.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-sync.js",
+    "line": 9,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXR9IVlIqOnXf6-i",
+    "rule": "javascript:S4125",
+    "severity": "CRITICAL",
+    "type": "BUG",
+    "message": "Invalid typeof comparison value.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-sync.js",
+    "line": 94,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXQWIVlIqOnXf6-J",
+    "rule": "javascript:S2245",
+    "severity": "MAJOR",
+    "type": "VULNERABILITY",
+    "message": "Make sure that using this pseudorandom number generator is safe here.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-pricing.js",
+    "line": 29,
+    "effort": "10min"
+  },
+  {
+    "key": "AaKUEXQWIVlIqOnXf6-L",
+    "rule": "javascript:S6679",
+    "severity": "MAJOR",
+    "type": "CODE_SMELL",
+    "message": "Use 'Number.isNaN()' to check for 'NaN' value",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-pricing.js",
+    "line": 53,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXQWIVlIqOnXf6-M",
+    "rule": "javascript:S3923",
+    "severity": "MAJOR",
+    "type": "BUG",
+    "message": "Remove this conditional structure or edit its code blocks so that they're not all the same.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-pricing.js",
+    "line": 61,
+    "effort": "15min"
+  },
+  {
+    "key": "AaKUEXQWIVlIqOnXf6-N",
+    "rule": "javascript:S1656",
+    "severity": "MAJOR",
+    "type": "BUG",
+    "message": "'value' is assigned to itself.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-pricing.js",
+    "line": 71,
+    "effort": "3min"
+  },
+  {
+    "key": "AaKUEXR5IVlIqOnXf6-Q",
+    "rule": "javascript:S2688",
+    "severity": "MAJOR",
+    "type": "BUG",
+    "message": "Use the isNaN function to compare with NaN.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-report.js",
+    "line": 24,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXR5IVlIqOnXf6-S",
+    "rule": "javascript:S2688",
+    "severity": "MAJOR",
+    "type": "BUG",
+    "message": "Use the isNaN function to compare with NaN.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-report.js",
+    "line": 27,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXR5IVlIqOnXf6-U",
+    "rule": "javascript:S1763",
+    "severity": "MAJOR",
+    "type": "BUG",
+    "message": "Unreachable code.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-report.js",
+    "line": 39,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXR5IVlIqOnXf6-V",
+    "rule": "javascript:S1534",
+    "severity": "MAJOR",
+    "type": "BUG",
+    "message": "Duplicate name 'total'.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-report.js",
+    "line": 52,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXR5IVlIqOnXf6-W",
+    "rule": "javascript:S2123",
+    "severity": "MAJOR",
+    "type": "BUG",
+    "message": "Remove this increment or correct the code not to waste it.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-report.js",
+    "line": 63,
+    "effort": "5min"
+  },
+  {
+    "key": "AaKUEXR9IVlIqOnXf6-e",
+    "rule": "javascript:S3923",
+    "severity": "MAJOR",
+    "type": "BUG",
+    "message": "Remove this conditional structure or edit its code blocks so that they're not all the same.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-sync.js",
+    "line": 35,
+    "effort": "15min"
+  },
+  {
+    "key": "AaKUEXR9IVlIqOnXf6-f",
+    "rule": "javascript:S1862",
+    "severity": "MAJOR",
+    "type": "BUG",
+    "message": "This condition is covered by the one on line 43",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-sync.js",
+    "line": 45,
+    "effort": "10min"
+  },
+  {
+    "key": "AaKUEXR9IVlIqOnXf6-g",
+    "rule": "javascript:S1764",
+    "severity": "MAJOR",
+    "type": "BUG",
+    "message": "Correct one of the identical sub-expressions on both sides of operator \"||\"",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-sync.js",
+    "line": 54,
+    "effort": "2min"
+  },
+  {
+    "key": "AaKUEXR9IVlIqOnXf6-h",
+    "rule": "javascript:S1656",
+    "severity": "MAJOR",
+    "type": "BUG",
+    "message": "'value' is assigned to itself.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-sync.js",
+    "line": 62,
+    "effort": "3min"
+  },
+  {
+    "key": "AaKUEXR5IVlIqOnXf6-R",
+    "rule": "javascript:S7773",
+    "severity": "MINOR",
+    "type": "CODE_SMELL",
+    "message": "Prefer `Number.NaN` over `NaN`.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-report.js",
+    "line": 24,
+    "effort": "2min"
+  },
+  {
+    "key": "AaKUEXR5IVlIqOnXf6-T",
+    "rule": "javascript:S7773",
+    "severity": "MINOR",
+    "type": "CODE_SMELL",
+    "message": "Prefer `Number.NaN` over `NaN`.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-report.js",
+    "line": 27,
+    "effort": "2min"
+  },
+  {
+    "key": "AaKUEXR9IVlIqOnXf6-a",
+    "rule": "javascript:S5332",
+    "severity": "MINOR",
+    "type": "VULNERABILITY",
+    "message": "Using http protocol is insecure. Use https instead.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-sync.js",
+    "line": 8,
+    "effort": "30min"
+  },
+  {
+    "key": "AaKUEXR9IVlIqOnXf6-c",
+    "rule": "javascript:S1313",
+    "severity": "MINOR",
+    "type": "CODE_SMELL",
+    "message": "Make sure using a hardcoded IP address 192.168.1.50 is safe here.",
+    "component": "cbbcj_tech-debt-night-crew:target-app/src/legacy/legacy-sync.js",
+    "line": 9,
+    "effort": "30min"
+  }
+]

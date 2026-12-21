@@ -61,6 +61,20 @@ node src/night-shift.mjs --max 3    # attempt at most 3 issues
 Logs, queue, checkpoints, Tirion session logs and the morning report land in
 `runs/<date>/`.
 
+## The overnight run (evidence)
+
+On 2026-12-21 20:05 (UTC+8) the crew clocked in unattended and worked a
+30-issue SonarQube queue for ~7.5 hours (the host was replaced several times
+mid-shift; checkpoint + `--resume` picked the queue back up each time without
+redoing finished fixes). Result: 18 fixed and committed overnight, 9 marked
+`needs-human`, 3 `no-change` — see
+[`runs/2026-12-21/MORNING-REPORT.md`](runs/2026-12-21/MORNING-REPORT.md),
+with `night-shift.jsonl`, `queue.json`, `state.json`, `checkpoint.json` and
+every Tirion session log alongside it in `runs/2026-12-21/`. The 9
+`needs-human` items (plus the shell-script issues outside the queue) were
+repaired the next morning in three further Tirion headless sessions
+(`runs/2026-12-22/`), each batch gated on the full test suite (45/45).
+
 ## Tools used
 
 - **Tirion** (Sonar) — main build tool: it generated `target-app/` and makes
