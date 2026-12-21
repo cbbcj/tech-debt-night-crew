@@ -30,12 +30,11 @@ function generateSessionToken(user) {
   return md5Checksum(raw);
 }
 
-// Applies a legacy discount code. The SAVE10 case falls through to SAVE20.
+// Applies a legacy discount code. Both codes take the 20% discount.
 function applyDiscountCode(price, code) {
   var discount = 0;
   switch (code) {
     case 'SAVE10':
-      discount = 0.1;
     case 'SAVE20':
       discount = 0.2;
       break;
