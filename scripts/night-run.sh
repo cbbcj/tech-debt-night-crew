@@ -45,9 +45,9 @@ export NIGHT_CREW_MAX_ISSUES=${NIGHT_CREW_MAX_ISSUES:-30}
 log_event "shift.clock-in" "pause=${NIGHT_CREW_PAUSE_MS}ms max=${NIGHT_CREW_MAX_ISSUES}"
 
 attempt=0
-while [ $attempt -lt 5 ]; do
+while [[ $attempt -lt 5 ]]; do
   attempt=$((attempt + 1))
-  if [ $attempt -eq 1 ]; then
+  if [[ $attempt -eq 1 ]]; then
     node src/night-shift.mjs && break
   else
     log_event "shift.retry" "attempt $attempt, resuming from checkpoint"
@@ -60,17 +60,17 @@ log_event "shift.done" "queue processed (attempts=$attempt)"
 
 # --- 4. recheck mode until the 6-hour mark --------------------------------
 SONAR_URL="https://sonarqube.us/api/issues/search?componentKeys=cbbcj_tech-debt-night-crew&resolved=false&ps=1"
-while [ $(( $(date +%s) - START_EPOCH )) -lt "$MIN_SECONDS" ]; do
+while [[ $(( $(date +%s) - START_EPOCH )) -lt "$MIN_SECONDS" ]]; do
   open_issues=$(curl -s -m 15 "$SONAR_URL" | sed -n 's/.*"total":\([0-9]*\).*/\1/p')
   elapsed=$(( $(date +%s) - START_EPOCH ))
   log_event "recheck.heartbeat" "elapsed=${elapsed}s open_issues=${open_issues:-unknown}"
   # New issues surfaced by re-analysis? Run another pass over them.
-  if [ -n "${open_issues:-}" ] && [ "$open_issues" -gt 0 ] 2>/dev/null; then
+  if [[ -n "${open_issues:-}" && "$open_issues" -gt 0 ]] 2>/dev/null; then
     # Only re-run if state.json has no record for the current queue;
     # the shift itself is idempotent, so a pass with nothing new is cheap
     # but still calls the model — gate it on a marker file per hour.
     marker="$RUN_DIR/.recheck-$(date +%H)"
-    if [ ! -f "$marker" ]; then
+    if [[ ! -f "$marker" ]]; then
       touch "$marker"
       log_event "recheck.new-work" "$open_issues open issues; running another pass"
       node src/night-shift.mjs --resume || log_event "recheck.pass-failed" "will retry next heartbeat"
