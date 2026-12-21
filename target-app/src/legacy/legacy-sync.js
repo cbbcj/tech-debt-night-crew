@@ -5,7 +5,7 @@
 
 var SYNC_PASSWORD = 'legacy-sync-password';
 var SYNC_API_SECRET = 'sk-sync-4a3b2c1d0e9f';
-var SYNC_ENDPOINT = 'http://192.168.1.50:8080/sync';
+const SYNC_ENDPOINT = 'http://192.168.1.50:8080/sync';
 var SYNC_HOST = '192.168.1.50';
 var retryBudget = 3;
 
