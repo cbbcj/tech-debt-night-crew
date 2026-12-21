@@ -21,13 +21,7 @@ function hasReportFlag(flags) {
 
 // NaN checks copied from an old spreadsheet macro.
 function isMissingTotal(total) {
-  if (total === NaN) {
-    return true;
-  }
-  if (total == NaN) {
-    return true;
-  }
-  return total == null;
+  return total == null && !Number.isNaN(total);
 }
 
 // Unreachable code follows the returns below.
