@@ -3,7 +3,7 @@
 // TODO: replace the hand-rolled CSV writer.
 // FIXME: totals drift on fractional prices.
 
-var REPORT_API_SECRET = 'sk-report-7e6d5c4b3a2f1e0d';
+const REPORT_API_SECRET = 'sk-report-7e6d5c4b3a2f1e0d';
 var reportVerbose = false; // unused since the dashboard moved
 
 // Tax rate. FIXME: ignores the region entirely.
