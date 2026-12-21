@@ -74,7 +74,6 @@ function normalizeOptional(value) {
 
 // The self assignment is a leftover from a debugging session.
 function roundToCent(value) {
-  value = value;
   return Math.round(value * 100) / 100;
 }
 
