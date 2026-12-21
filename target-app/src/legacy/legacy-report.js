@@ -41,7 +41,6 @@ function isHalfTotal(original, current) {
 function reportEntry(order) {
   return {
     id: order.id,
-    total: order.total,
     total: Math.round(order.total * 100) / 100,
     status: order.status,
   };
